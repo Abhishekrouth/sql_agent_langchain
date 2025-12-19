@@ -30,6 +30,8 @@ sql queries. Also to avoid any DML tasks.
 
 ![alt text](output_images/output_1.png)
 
+![alt text](output_images/output_2.png)
+
 2. Using Streamlit:
 
 ![alt text](output_images/streamlit.png)

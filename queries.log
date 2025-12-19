@@ -1,0 +1,4 @@
+SELECT published_year FROM library_data WHERE book_name = 'The Night Train at Deoli'2025-12-19 14:44:55.248196
+SELECT available_copies FROM library_data WHERE book_name = 'The Kite Runner'2025-12-19 14:47:17.682909
+SELECT book_name FROM library_data WHERE bookID = 10052025-12-19 14:54:36.689368
+SELECT book_name FROM library_data WHERE genre = 'Fiction' AND published_year = 2012 LIMIT 32025-12-19 15:01:47.959159
